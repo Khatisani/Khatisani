@@ -1,69 +1,75 @@
-
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=FF1493&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Khatisani+%E2%9C%A8;Welcome+to+my+profile!;Building+things+that+glow+%E2%9A%A1" alt="Typing SVG" />
-
-<br>
-<p align="center"&color=FF1493>
-   🧬 Applied Bioinformatics 🧬 | 👩🏻‍💻 Software Engineer & Full-Stack Developer 👩🏻‍💻 |  ⚡ Tech Mentor and Advocate ⚡
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=FF4791&center=true&vCenter=true&width=620&lines=Hi+there!+I'm+Khatisani;Welcome+to+my+profile!;Building+things+that+glow" alt="Typing SVG" />
 </p>
 
-<br>
+<p align="center">
+  <sup>&bull; &bull; &bull; SPECIAL EDITION &bull; &bull; &bull;</sup>
+  <br />
+  <!-- <img src="https://img.shields.io/badge/KHATISANI%20MONGWE-ff4791?style=for-the-badge&labelColor=241123" alt="Khatisani Mongwe" /> -->
+  <br />
+  <sub>BIO + CODE &bull; SOFTWARE ENGINEERING &amp; APPLIED BIOINFORMATICS</sub>
+</p>
+
+<p align="center">
+  <kbd>VOL. 2026 &bull; NO. 01</kbd> &nbsp;&bull;&nbsp;
+  <kbd>APPLIED BIOINFORMATICS</kbd> &nbsp;&bull;&nbsp;
+  <kbd>SOFTWARE &amp; FULL-STACK</kbd> &nbsp;&bull;&nbsp;
+  <kbd>MENTOR &amp; ADVOCATE</kbd>
+</p>
+
+---
+
+> Wet lab to dry lab — bridging biology, full-stack code, and digital access.
+>
+> Wits graduate in Molecular &amp; Cell Biology (Applied Bioinformatics) building software, data workflows, Web3 experiments, and community initiatives across South Africa. Coder on a pink/dark setup with zero patience for light mode.
 
 <p align="center">
   <a href="https://linkedin.com/in/khatisanimongwe">
-    <img src="https://img.shields.io/badge/LinkedIn-002FA7?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-ff4791?style=for-the-badge&logo=linkedin&logoColor=241123&labelColor=ffd6ea" alt="LinkedIn" />
   </a> &nbsp;
   <a href="mailto:khatisanimongwe@gmail.com">
-    <img src="https://img.shields.io/badge/Email-b026ff?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL-ff1f78?style=for-the-badge&logo=gmail&logoColor=241123&labelColor=ffd6ea" alt="Email" />
   </a> &nbsp;
-  <a href="https://my-website-beryl-ten-31.vercel.app" >
-    <img src="https://img.shields.io/badge/Website-39ff14?style=for-the-badge&logo=vercel&logoColor=black" />
+  <a href="https://my-website-beryl-ten-31.vercel.app">
+    <img src="https://img.shields.io/badge/WEBSITE-ff85b3?style=for-the-badge&logo=vercel&logoColor=241123&labelColor=241123" alt="Website" />
   </a> &nbsp;
-  <a href="https://profiles.cyfrin.io/u/khatisani" >
-    <img src="https://img.shields.io/badge/Cyfrin-FF5F1F?style=for-the-badge&logo=solidity&logoColor=white" />
+  <a href="https://profiles.cyfrin.io/u/khatisani">
+    <img src="https://img.shields.io/badge/CYFRIN-ff4791?style=for-the-badge&logo=solidity&logoColor=241123&labelColor=ffd6ea" alt="Cyfrin" />
   </a>
 </p>
 
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&pause=3000&color=FF1493&center=true&vCenter=true&width=650&lines=%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it's+bad.%22;%22Talk+is+cheap.+Show+me+the+code.%22;%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22" alt="Dev Quote" />
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Khatisani/Khatisani/output/pink-snake.svg" alt="Contribution snake animation" width="100%"/>
-
-<br>
+---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,solidity,mysql,js,ts,tailwind,html&theme=dark" alt="Tech stack icons"/>
+  <strong>Talk is cheap. Show me the code.</strong>
 </p>
 
-<br>
+<img src="https://raw.githubusercontent.com/Khatisani/Khatisani/output/pink-snake.svg" alt="Contribution snake animation" width="100%" />
+
+---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/khatisani/khatisani/main/assets/scarletwitch.gif" width="700" alt="Scarlet Witch">
+  <img src="https://img.shields.io/badge/PYTHON-ff4791?style=for-the-badge&logo=python&logoColor=241123&labelColor=ffd6ea" alt="Python" />
+  <img src="https://img.shields.io/badge/JAVA-ff85b3?style=for-the-badge&logo=openjdk&logoColor=241123&labelColor=ffe6f2" alt="Java" />
+  <img src="https://img.shields.io/badge/SOLIDITY-ff1f78?style=for-the-badge&logo=solidity&logoColor=241123&labelColor=ffd6ea" alt="Solidity" />
+  <img src="https://img.shields.io/badge/SQL-ff85b3?style=for-the-badge&logo=mysql&logoColor=241123&labelColor=ffe6f2" alt="MySQL" />
+
+  <img src="https://img.shields.io/badge/JAVASCRIPT-ff1f78?style=for-the-badge&logo=javascript&logoColor=241123&labelColor=ffd6ea" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-ff4791?style=for-the-badge&logo=typescript&logoColor=241123&labelColor=ffe6f2" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/CSS-ff85b3?style=for-the-badge&logo=tailwindcss&logoColor=241123&labelColor=ffd6ea" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML-ff4791?style=for-the-badge&logo=html5&logoColor=241123&labelColor=ffe6f2" alt="HTML" />
 </p>
- 
-<br>
 
-<!-- <p align="center">
-<div style="padding: 3px; border-radius: 12px; background: linear-gradient(135deg, #FF1493, #8A2BE2, #00BFFF, #00FF7F); box-shadow: 0 0 20px rgba(255, 20, 147, 0.6);">
-  <div style="background-color: #0d1117; padding: 15px; border-radius: 10px;">
-    <p align="center">
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=khatisani&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=FF1493&text_color=FFFFFF&icon_color=00BFFF&border_color=0d1117&hide_border=true" width="48%" />
-      <img src="https://github-readme-streak-stats.herokuapp.com?user=khatisani&background=0d1117&side_bg=0d1117&stroke=0d1117&ring=8A2BE2&fire=FF1493&currStreakNum=00FF7F&sideNums=00BFFF&dates=FFFFFF&text=FFFFFF&hide_border=true" width="48%" />
-    </p>
-    <p align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khatisani&theme=radical" width="90%" alt="Profile Details Card"/>
-    </p>
-  </div>
-</div> -->
-
-<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/khatisani/khatisani/main/assets/scarletwitch.gif" width="700" alt="Scarlet Witch" />
+</p>
 
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a001a,100:000000&height=120&section=footer" /> </div>
-<br>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khatisani&theme=radical" width="90%" alt="Profile Details Card" />
+</p>
 
-<hr>
 
-
+<p align="center">
+  <kbd><strong>KHATISANI MONGWE</strong></kbd> &nbsp;&bull;&nbsp; <sub>PINK IDE ONLY &bull; NO LIGHT MODE</sub>
+</p>
